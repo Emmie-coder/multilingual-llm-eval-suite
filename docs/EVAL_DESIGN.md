@@ -39,9 +39,12 @@ one-line root-cause note; the failures are the product, not an embarrassment.
 
 ## Models under comparison
 
-To be locked before the first run and recorded here with the reasoning —
-hiring managers read reasoning, not just scores. Free-tier first where quality
-allows; any API use gets a small spend cap before the first run.
+**Locked 2027-01-01: `openai/gpt-oss-120b` vs `openai/gpt-oss-20b` on Groq's
+free tier.** Same model family, different size — the comparison isolates one
+variable (scale) instead of confounding family, training data and size. Both
+fit the free quota for a full 30-case pass with room for re-runs, so the run
+is reproducible by anyone at zero cost. Runner: `run_eval.py` (temperature
+0.2, identical prompts, raw outputs saved before human scoring).
 
 ## Done when
 
