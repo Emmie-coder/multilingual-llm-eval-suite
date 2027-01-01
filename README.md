@@ -7,8 +7,12 @@ By [Okpeke Efiye Emmanuel](https://github.com/Emmie-coder) — AI technologist, 
 ## Status
 
 🔨 Building in public as part of a 30-day proof sprint (28 Dec 2026 – 26 Jan 2027).
-Design and starter case set are live; the first scored model comparison is next.
-Results will be published in full — including cases where both models fail.
+
+**First scored run (2027-01-01): gpt-oss-120b 27/29 · gpt-oss-20b 25/29.**
+Highlights: the 20b returned empty answers 3 times; the 120b confidently
+quoted the wrong anthem line; both failed formal Swedish register.
+Full results, failures and an honest case-design flaw:
+[`results/RESULTS-2027-01-01.md`](results/RESULTS-2027-01-01.md)
 
 ## What this tests
 

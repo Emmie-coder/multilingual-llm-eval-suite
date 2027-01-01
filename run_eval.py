@@ -29,7 +29,7 @@ def call(model: str, prompt: str, key: str) -> str:
     }).encode()
     req = urllib.request.Request(API, data=body, headers={
         "Authorization": f"Bearer {key}",
-        "Content-Type": "application/json",
+        "Content-Type": "application/json", "User-Agent": "multilingual-llm-eval-suite/0.1",
     })
     with urllib.request.urlopen(req, timeout=60) as resp:
         data = json.loads(resp.read())
