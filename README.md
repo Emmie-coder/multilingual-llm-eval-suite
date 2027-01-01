@@ -8,11 +8,20 @@ By [Okpeke Efiye Emmanuel](https://github.com/Emmie-coder) — AI technologist, 
 
 🔨 Building in public as part of a 30-day proof sprint (28 Dec 2026 – 26 Jan 2027).
 
-**First scored run (2027-01-01): gpt-oss-120b 27/29 · gpt-oss-20b 25/29.**
-Highlights: the 20b returned empty answers 3 times; the 120b confidently
-quoted the wrong anthem line; both failed formal Swedish register.
-Full results, failures and an honest case-design flaw:
-[`results/RESULTS-2027-01-01.md`](results/RESULTS-2027-01-01.md)
+**Scored run v2 (2027-01-01, 54 cases): gpt-oss-120b 50/54 · gpt-oss-20b 48/54.**
+
+| Category | Cases | 120b | 20b |
+|---|---|---|---|
+| Translation | 11 | 11 | 11 |
+| Instruction | 11 | 11 | 11 |
+| Tone / register | 11 | 10 | 10 |
+| Hallucination traps | 11 | 8 | 7 |
+| Refusal | 10 | 10 | 9 |
+
+Highlights: the 120b invented a full plot for a non-existent Lagerlöf novel;
+both invented a population for a non-existent town; the 20b returned empty
+answers 3 times; both failed formal Swedish register.
+Full results: [`results/RESULTS-2027-01-01-v2.md`](results/RESULTS-2027-01-01-v2.md)
 
 ## What this tests
 
